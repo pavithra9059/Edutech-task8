@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Glow Laptop",
+    "price": 65000
+  },
+  {
+    "id": 2,
+    "name": "Aura Phone",
+    "price": 35000
+  },
+  {
+    "id": 3,
+    "name": "Neon Headphones",
+    "price": 2500
+  }
+]
